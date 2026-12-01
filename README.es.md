@@ -2,7 +2,7 @@
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
-[![blinda-site](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![blinda-site](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-blinda-site/
 
 ## QuêÂ© es
 
@@ -12,13 +12,13 @@ blinda-site es un mêÂ©todo para que tu agente de IA (Claude Code o Codex) p
 
 ## ê°Å¸ââ GuêÂ­a de uso
 
-GuêÂ­a completa (landing + paso a paso): **https://linnoff88-dev.github.io/
+GuêÂ­a completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-blinda-site/
 
 ## CêÂ³mo usarlo hoy
 
-1. Clona el kit: `git clone https://github.com/linnoff88-dev/blinda-site ~/projetos/blinda-site`
+1. Clona el kit: `git clone https://github.com/linnoff88-dev/arckhe-blinda-site ~/projetos/blinda-site`
 2. Abre Claude Code o Codex en la carpeta de **tu sitio** y pide:
-   > Sigue ~/projetos/blinda-site/METODO.md, etapas 1 a 3. Solo lectura: no modifiques nada fuera de la carpeta blindagem/. Guarda blindagem/relatorio.md y blindagem/plano.md.
+   > Sigue ~/projetos/arckhe-blinda-site/METODO.md, etapas 1 a 3. Solo lectura: no modifiques nada fuera de la carpeta blindagem/. Guarda blindagem/relatorio.md y blindagem/plano.md.
 3. Lee el informe y el plan, aprueba los êÂ­tems y pide las etapas 4 (respaldo) y 5 (simulaciêÂ³n).
 4. Con la simulaciêÂ³n aprobada, pide las etapas 6 (aplicar) y 7 (verificar).
 
