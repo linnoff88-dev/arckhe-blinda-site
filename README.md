@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![blinda-site](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-blinda-site/guia/)
+[![blinda-site](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-blinda-site/guia/index.html)
 
 ## O que é
 
@@ -44,4 +44,4 @@ Diagnosticar → Relatório → Plano → Backup → Simular → Aplicar → Ver
 
 ## Licença
 
-MIT. Gratuito e aberto — [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-blinda-site).
+MIT. Gratuito e aberto — [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-blinda-site/guia/index.html).
