@@ -44,4 +44,4 @@ Diagnosticar ê¢â â Informe ê¢â â Plan ê¢â â Res
 
 ## Licencia
 
-MIT. Gratuito y abierto ê¢â¬â [ARCKHê AI](https://ARCKHê AI).
+MIT. Gratuito y abierto ê¢â¬â [ARCKHÉ AI](https://ARCKHÉ AI).

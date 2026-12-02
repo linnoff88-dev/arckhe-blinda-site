@@ -5,7 +5,7 @@ Kit para o agente fiscalizar a seguranêÂ§a de um site por dentro (projeto l
 - Repo `linnoff88-dev/blinda-site`, autor dos commits `linnoff88-dev <linnoff88-dev@gmail.com>`.
 - Guia em `guia/` (PT) + `guia/en/` + `guia/es/`, GitHub Pages da raiz.
 - Nunca colocar valor de segredo em relatêÂ³rio, exemplo ou log.
-- Piloto nos sites ARCKHê: ver a tabela "Piloto" do `ROADMAP.md`.
+- Piloto nos sites ARCKHÉ: ver a tabela "Piloto" do `ROADMAP.md`.
 
 ## Self-learning
 

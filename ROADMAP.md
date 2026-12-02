@@ -4,9 +4,9 @@
 
 ## Por que existe
 
-Em 10/10/2026 um scanner externo deu nota D (46/100) ao ARCKHê AI. As correêÂ§êÂµes foram pequenas, mas o caso mostrou trêÂªs coisas:
+Em 10/10/2026 um scanner externo deu nota D (46/100) ao ARCKHÉ AI. As correêÂ§êÂµes foram pequenas, mas o caso mostrou trêÂªs coisas:
 
-- O problema mais sêÂ©rio nem estava no site testado: **pay.ARCKHê.pro** (o checkout) nêÂ£o enviava nenhum cabeêÂ§alho de seguranêÂ§a.
+- O problema mais sêÂ©rio nem estava no site testado: **pay.ARCKHÉ.pro** (o checkout) nêÂ£o enviava nenhum cabeêÂ§alho de seguranêÂ§a.
 - Varrer o site de fora tem limite (lêÂª 1 pêÂ¡gina) e, em site de terceiros, pode parecer invasêÂ£o.
 - Corrigir sem mêÂ©todo quebra coisas: a CSP "completa" teria tirado o cache do portal.
 
@@ -73,14 +73,14 @@ Exemplos reais (piloto 10/10/2026):
 ### v3
 - Painel com o histêÂ³rico das notas de cada site.
 
-## Piloto (sites do ARCKHê)
+## Piloto (sites do ARCKHÉ)
 
 | Ordem | Site | Repo | Por quêÂª |
 |---|---|---|---|
-| 1 | pay.ARCKHê.pro | ARCKHêpro-mono/apps/pay | checkout; estava sem cabeêÂ§alhos |
-| 2 | ARCKHê AI | portal | maior trêÂ¡fego; jêÂ¡ corrigido no dia 10/10 (serve de referêÂªncia) |
-| 3 | ARCKHê.vip | ARCKHêVIPw/ARCKHê-vip-landing | estêÂ¡tico (Vite) ê¢â¬â testa o caminho sem Next |
-| 4 | eventos.ARCKHê.pro | ARCKHêeventos | muitas pêÂ¡ginas e scripts |
+| 1 | pay.ARCKHÉ.pro | ARCKHÉpro-mono/apps/pay | checkout; estava sem cabeêÂ§alhos |
+| 2 | ARCKHÉ AI | portal | maior trêÂ¡fego; jêÂ¡ corrigido no dia 10/10 (serve de referêÂªncia) |
+| 3 | ARCKHÉ.vip | ARCKHÉVIPw/ARCKHÉ-vip-landing | estêÂ¡tico (Vite) ê¢â¬â testa o caminho sem Next |
+| 4 | eventos.ARCKHÉ.pro | ARCKHÉeventos | muitas pêÂ¡ginas e scripts |
 
 ## Status
 
