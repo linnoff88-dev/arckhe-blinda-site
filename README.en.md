@@ -44,4 +44,4 @@ Diagnose â†’ Report â†’ Plan â†’ Backup â†’ Simulate â†�
 
 ## License
 
-MIT. Free and open â€” [ARCKHÉ AI](https://ARCKHÉ AI).
+MIT. Free and open â€” [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/).
