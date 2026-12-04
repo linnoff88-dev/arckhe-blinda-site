@@ -2,7 +2,7 @@
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
-[![blinda-site](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-blinda-site/
+[![blinda-site](https://linnoff88-dev.github.io/arckhe-blinda-site/guia/)](https://linnoff88-dev.github.io/arckhe-blinda-site/
 
 ## What it is
 

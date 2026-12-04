@@ -1,10 +1,10 @@
-# CLAUDE.md ê¢â¬â blinda-site
+# CLAUDE.md — blinda-site
 
-Kit para o agente fiscalizar a seguranêÂ§a de um site por dentro (projeto local), diagnosticar, planejar e corrigir com backup, simulaêÂ§êÂ£o e dois eixos de risco. Estado e prêÂ³ximos passos: `ROADMAP.md`. Roteiro que o agente segue: `METODO.md`.
+Kit para o agente fiscalizar a segurança de um site por dentro (projeto local), diagnosticar, planejar e corrigir com backup, simulação e dois eixos de risco. Estado e próximos passos: `ROADMAP.md`. Roteiro que o agente segue: `METODO.md`.
 
 - Repo `linnoff88-dev/blinda-site`, autor dos commits `linnoff88-dev <linnoff88-dev@gmail.com>`.
 - Guia em `guia/` (PT) + `guia/en/` + `guia/es/`, GitHub Pages da raiz.
-- Nunca colocar valor de segredo em relatêÂ³rio, exemplo ou log.
+- Nunca colocar valor de segredo em relatório, exemplo ou log.
 - Piloto nos sites ARCKHÉ: ver a tabela "Piloto" do `ROADMAP.md`.
 
 ## Self-learning

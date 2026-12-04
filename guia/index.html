@@ -1,26 +1,25 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>blinda-site ê¢â¬â seguranêÂ§a do site olhando por dentro</title>
-<meta name="description" content="MêÂ©todo para o seu agente de IA proteger um site lendo o projeto local: diagnêÂ³stico, plano, backup, simulaêÂ§êÂ£o e dois nêÂ­veis de risco.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-blinda-site/" 
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-blinda-site/" 
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-blinda-site/" 
+<title>blinda-site — segurança do site olhando por dentro</title>
+<meta name="description" content="Método para o seu agente de IA proteger um site lendo o projeto local: diagnóstico, plano, backup, simulação e dois níveis de risco.">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/blinda-site/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/blinda-site/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/blinda-site/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
-    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
+    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -40,8 +39,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .ARCKHÉ:hover{filter:brightness(1.15)}
+  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .inema:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -51,7 +50,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -85,7 +84,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -111,21 +110,21 @@
 <body>
 
 <nav><div class="wrap">
-  <a class="brand" href="#top"><span class="emoji">ê°Å¸âºÂ¡ê¯Â¸Â</span> blinda-site</a>
+  <a class="brand" href="#top"><span class="emoji">🛡️</span> blinda-site</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a class="inema" href="https://linnoff88-dev.github.io/arckhe-blinda-site" target="_blank" rel="noopener">ARCKHÉ AI.CLUB</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-blinda-site" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
-    <a class="sec" href="#oque">O que êÂ©</a>
+    <a class="sec" href="#oque">O que é</a>
     <a class="sec" href="#fluxo">Como funciona</a>
     <a class="sec" href="#guia">Guia de uso</a>
     <a class="sec" href="#roadmap">Roadmap</a>
     <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
-    <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">ê°Å¸Åâ¢</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-blinda-site" target="_blank" rel="noopener">GitHub</a>
+    <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
+    <a class="btn" href="https://github.com/inematds/blinda-site" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -133,163 +132,163 @@
   <div class="glow"></div>
   <div class="wrap">
     <div>
-      <span class="chip">MêÂ©todo + roadmap êÂ· scripts da v1 em construêÂ§êÂ£o</span>
+      <span class="chip">Método + roadmap · scripts da v1 em construção</span>
       <h1><span class="amb">Blinde</span> seu site olhando por dentro</h1>
-      <p class="lead">Seu agente lêÂª o projeto na sua mêÂ¡quina, aponta o que estêÂ¡ exposto, faz backup, simula a correêÂ§êÂ£o e sêÂ³ aplica o que vocêÂª aprovar.</p>
+      <p class="lead">Seu agente lê o projeto na sua máquina, aponta o que está exposto, faz backup, simula a correção e só aplica o que você aprovar.</p>
       <div class="cta">
-        <a class="btn" href="#guia">ComeêÂ§ar o guia</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-blinda-site" target="_blank" rel="noopener">Ver no GitHub</a>
+        <a class="btn" href="#guia">Começar o guia</a>
+        <a class="btn ghost" href="https://github.com/inematds/blinda-site" target="_blank" rel="noopener">Ver no GitHub</a>
       </div>
     </div>
-    <figure><img src="../capa/capa.png" alt="Banner: Blinde seu site ê¢â¬â seguranêÂ§a olhando por dentro"></figure>
+    <figure><img src="assets/banner.jpg" alt="Banner: Blinde seu site — segurança olhando por dentro"></figure>
   </div>
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">Em resumo</span>
-  <p>O blinda-site êÂ© um mêÂ©todo para o seu agente de IA (Claude Code ou Codex) proteger um site sem tocar no site que estêÂ¡ no ar. Ele lêÂª o cêÂ³digo e as configuraêÂ§êÂµes do projeto na sua mêÂ¡quina, encontra o que estêÂ¡ exposto e monta um plano de correêÂ§êÂµes. Cada correêÂ§êÂ£o vem com dois nêÂ­veis de risco: o quanto o problema êÂ© grave e o quanto a mudanêÂ§a pode quebrar algo. Antes de mexer, o mêÂ©todo exige backup e uma simulaêÂ§êÂ£o local. Para usar, basta ter o projeto do site no computador e um agente aberto na pasta dele.</p>
+  <p>O blinda-site é um método para o seu agente de IA (Claude Code ou Codex) proteger um site sem tocar no site que está no ar. Ele lê o código e as configurações do projeto na sua máquina, encontra o que está exposto e monta um plano de correções. Cada correção vem com dois níveis de risco: o quanto o problema é grave e o quanto a mudança pode quebrar algo. Antes de mexer, o método exige backup e uma simulação local. Para usar, basta ter o projeto do site no computador e um agente aberto na pasta dele.</p>
 </div></section>
 
 <section id="oque"><div class="wrap">
-  <span class="chip">O que êÂ©</span>
-  <h2>SeguranêÂ§a sem varrer o site de ninguêÂ©m</h2>
-  <p class="sub">Scanner externo lêÂª uma pêÂ¡gina e, em site de terceiro, pode parecer invasêÂ£o. Olhando por dentro, vocêÂª vêÂª muito mais e nêÂ£o pede licenêÂ§a a ninguêÂ©m.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/../capa/capa.png" alt="As etapas: diagnêÂ³stico, plano, backup, simulaêÂ§êÂ£o, aplicar e verificar" loading="lazy" style="width:100%;display:block"></figure>
+  <span class="chip">O que é</span>
+  <h2>Segurança sem varrer o site de ninguém</h2>
+  <p class="sub">Scanner externo lê uma página e, em site de terceiro, pode parecer invasão. Olhando por dentro, você vê muito mais e não pede licença a ninguém.</p>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="As etapas: diagnóstico, plano, backup, simulação, aplicar e verificar" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
-    <div class="card"><h3>ê°Å¸âÂ SêÂ³ local</h3><p>O diagnêÂ³stico lêÂª cêÂ³digo, config, lockfile e histêÂ³rico do git. Nenhuma requisiêÂ§êÂ£o ao site no ar, nenhuma alteraêÂ§êÂ£o no projeto.</p></div>
-    <div class="card"><h3>ê°Å¸âÂ¾ Backup e simulaêÂ§êÂ£o</h3><p>Nenhuma correêÂ§êÂ£o sem uma branch de backup e sem build, servidor local e navegador conferindo antes.</p></div>
-    <div class="card"><h3>ê¢Å¡âê¯Â¸Â Dois eixos de risco</h3><p>A gravidade do problema e o risco da correêÂ§êÂ£o sêÂ£o medidos separadamente. O que êÂ© arriscado sempre pergunta antes.</p></div>
+    <div class="card"><h3>🔍 Só local</h3><p>O diagnóstico lê código, config, lockfile e histórico do git. Nenhuma requisição ao site no ar, nenhuma alteração no projeto.</p></div>
+    <div class="card"><h3>💾 Backup e simulação</h3><p>Nenhuma correção sem uma branch de backup e sem build, servidor local e navegador conferindo antes.</p></div>
+    <div class="card"><h3>⚖️ Dois eixos de risco</h3><p>A gravidade do problema e o risco da correção são medidos separadamente. O que é arriscado sempre pergunta antes.</p></div>
   </div>
 </div></section>
 
 <section id="fluxo"><div class="wrap">
   <span class="chip">Como funciona</span>
   <h2>7 etapas, nessa ordem</h2>
-  <p class="sub">As trêÂªs primeiras sêÂ³ leem. Nada muda no projeto atêÂ© o plano ser aprovado e o backup existir.</p>
+  <p class="sub">As três primeiras só leem. Nada muda no projeto até o plano ser aprovado e o backup existir.</p>
   <div class="flow">
-    <span>1 Diagnosticar</span><span class="arr">ê¢â â</span>
-    <span>2 RelatêÂ³rio</span><span class="arr">ê¢â â</span>
-    <span>3 Plano</span><span class="arr">ê¢â â</span>
-    <span>4 Backup</span><span class="arr">ê¢â â</span>
-    <span>5 Simular</span><span class="arr">ê¢â â</span>
-    <span>6 Aplicar</span><span class="arr">ê¢â â</span>
+    <span>1 Diagnosticar</span><span class="arr">→</span>
+    <span>2 Relatório</span><span class="arr">→</span>
+    <span>3 Plano</span><span class="arr">→</span>
+    <span>4 Backup</span><span class="arr">→</span>
+    <span>5 Simular</span><span class="arr">→</span>
+    <span>6 Aplicar</span><span class="arr">→</span>
     <span>7 Verificar</span>
   </div>
   <div class="grid g3" style="margin-top:26px">
-    <div class="card"><h3>1. CabeêÂ§alhos e config</h3><p>CSP, X-Frame-Options, nosniff, Referrer-Policy e HSTS em <code>next.config</code>, <code>vercel.json</code>, <code>_headers</code>.</p></div>
-    <div class="card"><h3>2. DependêÂªncias</h3><p><code>npm audit</code> no lockfile, versêÂ£o do framework e se a linha dele ainda recebe correêÂ§êÂµes.</p></div>
-    <div class="card"><h3>3. Segredos</h3><p><code>.env</code> no git ou no histêÂ³rico, chave no cêÂ³digo, segredo exposto ao navegador.</p></div>
-    <div class="card"><h3>4. Banco e login</h3><p>Supabase: tabela sem RLS, <code>service_role</code> no front, rota de API sem checar sessêÂ£o. Sem migrations locais, o relatêÂ³rio diz "nêÂ£o verificado".</p></div>
-    <div class="card"><h3>5. CêÂ³digo (v2)</h3><p>O agente lêÂª e comenta: HTML injetado, redirecionamento aberto, upload sem limite.</p></div>
+    <div class="card"><h3>1. Cabeçalhos e config</h3><p>CSP, X-Frame-Options, nosniff, Referrer-Policy e HSTS em <code>next.config</code>, <code>vercel.json</code>, <code>_headers</code>.</p></div>
+    <div class="card"><h3>2. Dependências</h3><p><code>npm audit</code> no lockfile, versão do framework e se a linha dele ainda recebe correções.</p></div>
+    <div class="card"><h3>3. Segredos</h3><p><code>.env</code> no git ou no histórico, chave no código, segredo exposto ao navegador.</p></div>
+    <div class="card"><h3>4. Banco e login</h3><p>Supabase: tabela sem RLS, <code>service_role</code> no front, rota de API sem checar sessão. Sem migrations locais, o relatório diz "não verificado".</p></div>
+    <div class="card"><h3>5. Código (v2)</h3><p>O agente lê e comenta: HTML injetado, redirecionamento aberto, upload sem limite.</p></div>
   </div>
 </div></section>
 
 <section id="risco"><div class="wrap">
   <span class="chip">Matriz de risco</span>
-  <h2>Grave nem sempre êÂ© urgente de mexer</h2>
-  <p class="sub">Uma correêÂ§êÂ£o segura de um problema mêÂ©dio vem antes de uma correêÂ§êÂ£o arriscada de um problema grave, que espera o seu ok.</p>
+  <h2>Grave nem sempre é urgente de mexer</h2>
+  <p class="sub">Uma correção segura de um problema médio vem antes de uma correção arriscada de um problema grave, que espera o seu ok.</p>
   <div class="tablewrap"><table class="mx">
-    <tr><th></th><th>CorreêÂ§êÂ£o segura</th><th>Moderada</th><th>Arriscada</th></tr>
-    <tr><th>CrêÂ­tico</th><td class="ok">faz primeiro</td><td class="mid">faz, testando</td><td class="ask">pergunta antes</td></tr>
-    <tr><th>Alto / mêÂ©dio</th><td class="ok">faz</td><td class="mid">faz, testando</td><td class="ask">pergunta antes</td></tr>
+    <tr><th></th><th>Correção segura</th><th>Moderada</th><th>Arriscada</th></tr>
+    <tr><th>Crítico</th><td class="ok">faz primeiro</td><td class="mid">faz, testando</td><td class="ask">pergunta antes</td></tr>
+    <tr><th>Alto / médio</th><td class="ok">faz</td><td class="mid">faz, testando</td><td class="ask">pergunta antes</td></tr>
     <tr><th>Baixo</th><td class="ok">faz se for barato</td><td>anota</td><td>anota</td></tr>
   </table></div>
   <div class="tablewrap"><table class="mx">
-    <tr><th>Achado real</th><th>Gravidade</th><th>CorreêÂ§êÂ£o</th><th>Risco da correêÂ§êÂ£o</th></tr>
-    <tr><td>Checkout sem nenhum cabeêÂ§alho de seguranêÂ§a</td><td>alto</td><td>cabeêÂ§alhos + CSP mêÂ­nima</td><td class="ok">seguro</td></tr>
-    <tr><td>Next.js 16.1.6 na faixa de alertas publicados</td><td>mêÂ©dio</td><td>patch para 16.3.8</td><td class="ok">seguro</td></tr>
-    <tr><td>Next.js 14 sem novas correêÂ§êÂµes</td><td>alto</td><td>migrar para o 16</td><td class="ask">arriscado</td></tr>
-    <tr><td>Sem CSP de scripts</td><td>mêÂ©dio</td><td><code>script-src</code> com nonce</td><td class="ask">arriscado (tira o cache)</td></tr>
-    <tr><td>Chave secreta commitada</td><td>crêÂ­tico</td><td>trocar a chave</td><td class="mid">moderado</td></tr>
+    <tr><th>Achado real</th><th>Gravidade</th><th>Correção</th><th>Risco da correção</th></tr>
+    <tr><td>Checkout sem nenhum cabeçalho de segurança</td><td>alto</td><td>cabeçalhos + CSP mínima</td><td class="ok">seguro</td></tr>
+    <tr><td>Next.js 16.1.6 na faixa de alertas publicados</td><td>médio</td><td>patch para 16.3.8</td><td class="ok">seguro</td></tr>
+    <tr><td>Next.js 14 sem novas correções</td><td>alto</td><td>migrar para o 16</td><td class="ask">arriscado</td></tr>
+    <tr><td>Sem CSP de scripts</td><td>médio</td><td><code>script-src</code> com nonce</td><td class="ask">arriscado (tira o cache)</td></tr>
+    <tr><td>Chave secreta commitada</td><td>crítico</td><td>trocar a chave</td><td class="mid">moderado</td></tr>
   </table></div>
 </div></section>
 
 <section id="pre"><div class="wrap">
-  <span class="chip">PrêÂ©-requisitos</span>
+  <span class="chip">Pré-requisitos</span>
   <h2>O que precisa</h2>
-  <p class="sub">Nada de conta paga nem serviêÂ§o externo.</p>
+  <p class="sub">Nada de conta paga nem serviço externo.</p>
   <div class="grid g3">
-    <div class="card"><h3>O projeto local</h3><p>A pasta do site no seu computador, de preferêÂªncia com git.</p><pre><span class="k">cd</span> ~/projetos/meu-site
+    <div class="card"><h3>O projeto local</h3><p>A pasta do site no seu computador, de preferência com git.</p><pre><span class="k">cd</span> ~/projetos/meu-site
 <span class="k">git</span> status</pre></div>
     <div class="card"><h3>Um agente</h3><p>Claude Code ou Codex aberto na pasta do site.</p><pre><span class="k">claude</span>   <span class="c"># ou: codex</span></pre></div>
-    <div class="card"><h3>Node e npm</h3><p>Para o build, o <code>npm audit</code> e a simulaêÂ§êÂ£o local.</p><pre><span class="k">node</span> -v && <span class="k">npm</span> -v</pre></div>
+    <div class="card"><h3>Node e npm</h3><p>Para o build, o <code>npm audit</code> e a simulação local.</p><pre><span class="k">node</span> -v && <span class="k">npm</span> -v</pre></div>
   </div>
 </div></section>
 
 <section id="guia"><div class="wrap">
-  <span class="chip">Guia de uso êÂ· passo a passo</span>
+  <span class="chip">Guia de uso · passo a passo</span>
   <h2>Como usar hoje</h2>
-  <p class="sub">Enquanto os scripts da v1 nêÂ£o ficam prontos, o agente segue o roteiro do <code>METODO.md</code>.</p>
-  <div class="aviso">ê¢Å¡Â ê¯Â¸Â Estado em 10/10/2026: mêÂ©todo e roadmap publicados; os scripts automêÂ¡ticos das camadas 1ê¢â¬â4 ainda estêÂ£o em construêÂ§êÂ£o. O roteiro jêÂ¡ funciona com o agente fazendo as checagens.</div>
+  <p class="sub">Enquanto os scripts da v1 não ficam prontos, o agente segue o roteiro do <code>METODO.md</code>.</p>
+  <div class="aviso">⚠️ Estado em 10/10/2026: método e roadmap publicados; os scripts automáticos das camadas 1–4 ainda estão em construção. O roteiro já funciona com o agente fazendo as checagens.</div>
 
   <div class="step"><div class="b">1</div><div>
-    <h3>Baixe o mêÂ©todo</h3>
+    <h3>Baixe o método</h3>
     <p>Clone o kit ao lado do seu projeto.</p>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-blinda-site</span> ~/projetos/blinda-site</pre>
+<pre><span class="k">git clone</span> <span class="s">https://github.com/inematds/blinda-site</span> ~/projetos/blinda-site</pre>
   </div></div>
 
   <div class="step"><div class="b">2</div><div>
-    <h3>PeêÂ§a o diagnêÂ³stico (sêÂ³ leitura)</h3>
+    <h3>Peça o diagnóstico (só leitura)</h3>
     <p>Abra o agente na pasta do <strong>seu site</strong> e cole o pedido.</p>
 <pre><span class="c"># dentro do Claude Code / Codex, na pasta do site</span>
-<span class="s">Siga ~/projetos/arckhe-blinda-site/METODO.md, etapas 1 a 3.
-SêÂ³ leitura: nêÂ£o altere nada fora da pasta blindagem/.
+<span class="s">Siga ~/projetos/blinda-site/METODO.md, etapas 1 a 3.
+Só leitura: não altere nada fora da pasta blindagem/.
 Grave blindagem/relatorio.md e blindagem/plano.md.</span></pre>
   </div></div>
 
   <div class="step"><div class="b">3</div><div>
-    <h3>Leia o relatêÂ³rio e o plano</h3>
-    <p>Cada achado tem prova e gravidade; cada correêÂ§êÂ£o tem risco e "como testar". Marque o que aprova.</p>
+    <h3>Leia o relatório e o plano</h3>
+    <p>Cada achado tem prova e gravidade; cada correção tem risco e "como testar". Marque o que aprova.</p>
 <pre><span class="k">cat</span> blindagem/relatorio.md blindagem/plano.md</pre>
   </div></div>
 
   <div class="step"><div class="b">4</div><div>
-    <h3>Backup e simulaêÂ§êÂ£o</h3>
-    <p>O agente cria a branch de backup, aplica na branch, faz o build, sobe numa porta livre e confere cabeêÂ§alhos e console do navegador.</p>
-<pre><span class="s">Aprovo os itens 1, 2 e 4 do plano. FaêÂ§a as etapas 4 e 5 do METODO.md
-e me mostre o resultado da simulaêÂ§êÂ£o antes de aplicar.</span></pre>
+    <h3>Backup e simulação</h3>
+    <p>O agente cria a branch de backup, aplica na branch, faz o build, sobe numa porta livre e confere cabeçalhos e console do navegador.</p>
+<pre><span class="s">Aprovo os itens 1, 2 e 4 do plano. Faça as etapas 4 e 5 do METODO.md
+e me mostre o resultado da simulação antes de aplicar.</span></pre>
   </div></div>
 
   <div class="step"><div class="b">5</div><div>
     <h3>Aplicar e verificar</h3>
-    <p>Um commit por correêÂ§êÂ£o. No fim, o agente repete o diagnêÂ³stico e grava a tabela antes êâ depois.</p>
-<pre><span class="s">Pode aplicar (etapa 6) e verificar (etapa 7). Push sêÂ³ depois que eu olhar.</span></pre>
+    <p>Um commit por correção. No fim, o agente repete o diagnóstico e grava a tabela antes × depois.</p>
+<pre><span class="s">Pode aplicar (etapa 6) e verificar (etapa 7). Push só depois que eu olhar.</span></pre>
   </div></div>
 
   <div class="step"><div class="b">6</div><div>
-    <h3>Confira vocêÂª mesmo</h3>
-    <p>Depois de publicar, veja os cabeêÂ§alhos do seu prêÂ³prio site.</p>
+    <h3>Confira você mesmo</h3>
+    <p>Depois de publicar, veja os cabeçalhos do seu próprio site.</p>
 <pre><span class="k">curl</span> -sI <span class="s">https://seusite.com</span> | <span class="k">grep</span> -iE "content-security|x-frame|nosniff|referrer"</pre>
   </div></div>
 </div></section>
 
 <section id="exemplos"><div class="wrap">
   <span class="chip">Caso real</span>
-  <h2>De onde saiu o mêÂ©todo</h2>
-  <p class="sub">Em 10/10/2026 um scanner externo deu nota D (46/100) ao ARCKHÉ AI. Corrigimos os sites do ARCKHÉ êÂ  mêÂ£o, e a experiêÂªncia virou este roteiro.</p>
+  <h2>De onde saiu o método</h2>
+  <p class="sub">Em 10/10/2026 um scanner externo deu nota D (46/100) ao linnoff88-dev.github.io/arckhe-blinda-site. Corrigimos os sites do ARCKHÉ AI à mão, e a experiência virou este roteiro.</p>
   <div class="grid g3">
-    <div class="card"><h3>ARCKHÉ AI</h3><p>Next 16.1.6 ê¢â â 16.3.8, CSP mêÂ­nima, X-Frame-Options, nosniff, Referrer-Policy e <code>x-powered-by</code> desligado. Build, 12 testes e navegador sem erro.</p></div>
-    <div class="card"><h3>pay.ARCKHÉ AI</h3><p>O checkout nêÂ£o mandava <strong>nenhum</strong> cabeêÂ§alho de seguranêÂ§a e nem estava no scan. Ganhou todos, testado com os links do checkout.</p></div>
-    <div class="card"><h3>ARCKHÉ.vip e ARCKHÉ AI</h3><p>JêÂ¡ tinham quase tudo; ganharam a CSP mêÂ­nima. O ARCKHÉ AI ficou com a migraêÂ§êÂ£o do Next 14 anotada como correêÂ§êÂ£o arriscada.</p></div>
+    <div class="card"><h3>linnoff88-dev.github.io/arckhe-blinda-site</h3><p>Next 16.1.6 → 16.3.8, CSP mínima, X-Frame-Options, nosniff, Referrer-Policy e <code>x-powered-by</code> desligado. Build, 12 testes e navegador sem erro.</p></div>
+    <div class="card"><h3>pay.linnoff88-dev.github.io/arckhe-blinda-site</h3><p>O checkout não mandava <strong>nenhum</strong> cabeçalho de segurança e nem estava no scan. Ganhou todos, testado com os links do checkout.</p></div>
+    <div class="card"><h3>linnoff88-dev.github.io/arckhe-blinda-site e linnoff88-dev.github.io/arckhe-blinda-site</h3><p>Já tinham quase tudo; ganharam a CSP mínima. O linnoff88-dev.github.io/arckhe-blinda-site ficou com a migração do Next 14 anotada como correção arriscada.</p></div>
   </div>
 </div></section>
 
 <section id="roadmap"><div class="wrap">
   <span class="chip">Roadmap</span>
-  <h2>PrêÂ³ximos passos</h2>
-  <p class="sub">Piloto nos sites do ARCKHÉ, nesta ordem: pay.ARCKHÉ AI, ARCKHÉ AI, ARCKHÉ.vip, eventos.ARCKHÉ AI.</p>
-  <div class="phase"><div class="tag">v0 ê¢Åâ</div><div class="d"><strong>MêÂ©todo e roadmap</strong><span>METODO.md, matriz de risco, modelos de relatêÂ³rio e plano. Publicado.</span></div></div>
-  <div class="phase"><div class="tag">v1</div><div class="d"><strong>Scripts das camadas 1ê¢â¬â4 + skill</strong><span>Checagens automêÂ¡ticas que sêÂ³ leem, relatêÂ³rio gerado, skill para Claude Code e Codex, piloto nos 4 sites.</span></div></div>
-  <div class="phase"><div class="tag">v2</div><div class="d"><strong>Camada de cêÂ³digo + modo CI</strong><span>O agente lêÂª o cêÂ³digo e aponta riscos; diagnêÂ³stico a cada push no GitHub Actions.</span></div></div>
-  <div class="phase"><div class="tag">v3</div><div class="d"><strong>Painel</strong><span>HistêÂ³rico das notas de cada site ao longo do tempo.</span></div></div>
+  <h2>Próximos passos</h2>
+  <p class="sub">Piloto nos sites do ARCKHÉ AI, nesta ordem: pay.linnoff88-dev.github.io/arckhe-blinda-site, linnoff88-dev.github.io/arckhe-blinda-site, linnoff88-dev.github.io/arckhe-blinda-site, eventos.linnoff88-dev.github.io/arckhe-blinda-site.</p>
+  <div class="phase"><div class="tag">v0 ✓</div><div class="d"><strong>Método e roadmap</strong><span>METODO.md, matriz de risco, modelos de relatório e plano. Publicado.</span></div></div>
+  <div class="phase"><div class="tag">v1</div><div class="d"><strong>Scripts das camadas 1–4 + skill</strong><span>Checagens automáticas que só leem, relatório gerado, skill para Claude Code e Codex, piloto nos 4 sites.</span></div></div>
+  <div class="phase"><div class="tag">v2</div><div class="d"><strong>Camada de código + modo CI</strong><span>O agente lê o código e aponta riscos; diagnóstico a cada push no GitHub Actions.</span></div></div>
+  <div class="phase"><div class="tag">v3</div><div class="d"><strong>Painel</strong><span>Histórico das notas de cada site ao longo do tempo.</span></div></div>
 </div></section>
 
 <footer>
   <div class="wrap">
-    <div class="pill">Claude Code / Codex</div><div class="pill">Next.js êÂ· Vite êÂ· Vercel</div><div class="pill">MIT</div>
-    <p style="margin-top:18px">blinda-site êÂ· gratuito e aberto êÂ·
-      <a href="https://github.com/linnoff88-dev/arckhe-blinda-site">linnoff88-dev/blinda-site</a> êÂ·
-      <a href="https://linnoff88-dev.github.io/arckhe-ai/">ARCKHÉ AI</a></p>
+    <div class="pill">Claude Code / Codex</div><div class="pill">Next.js · Vite · Vercel</div><div class="pill">MIT</div>
+    <p style="margin-top:18px">blinda-site · gratuito e aberto ·
+      <a href="https://github.com/inematds/blinda-site">linnoff88-dev/blinda-site</a> ·
+      <a href="https://linnoff88-dev.github.io/arckhe-blinda-site">ARCKHÉ AI.CLUB</a></p>
   </div>
 </footer>
 
@@ -297,10 +296,10 @@ e me mostre o resultado da simulaêÂ§êÂ£o antes de aplicar.</span></pre
   (function(){
     var KEY='blinda-site-theme';
     var b=document.body, t=document.getElementById('themeToggle');
-    if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='ê¢Ëâ¬ê¯Â¸Â'; }
+    if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='☀️'; }
     t.addEventListener('click',function(){
       var light=b.classList.toggle('light');
-      t.textContent=light?'ê¢Ëâ¬ê¯Â¸Â':'ê°Å¸Åâ¢';
+      t.textContent=light?'☀️':'🌙';
       localStorage.setItem(KEY, light?'light':'dark');
     });
   })();
