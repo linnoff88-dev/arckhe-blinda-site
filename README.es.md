@@ -1,8 +1,8 @@
-# ê°Å¸âºÂ¡ê¯Â¸Â blinda-site
+# 🛡️ blinda-site
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![blinda-site](https://linnoff88-dev.github.io/arckhe-blinda-site/guia/)](https://linnoff88-dev.github.io/arckhe-blinda-site/
+[![blinda-site](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-blinda-site/guia/es/)
 
 ## Qué es
 
@@ -12,7 +12,7 @@ blinda-site es un método para que tu agente de IA (Claude Code o Codex) proteja
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-blinda-site/
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-blinda-site/guia/es/**
 
 ## Cómo usarlo hoy
 
@@ -44,4 +44,4 @@ Diagnosticar → Informe → Plan → Respaldo → Simular → Aplicar → Verif
 
 ## Licencia
 
-MIT. Gratuito y abierto — [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/).
+MIT. Gratuito y abierto — [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-blinda-site/arckhe-blinda-site).

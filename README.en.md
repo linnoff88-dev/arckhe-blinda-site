@@ -1,8 +1,8 @@
-# ðŸ›¡ï¸ blinda-site
+# 🛡️ blinda-site
 
-**ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![blinda-site](https://linnoff88-dev.github.io/arckhe-blinda-site/guia/)](https://linnoff88-dev.github.io/arckhe-blinda-site/
+[![blinda-site](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-blinda-site/guia/en/)
 
 ## What it is
 
@@ -10,9 +10,9 @@ blinda-site is a method for your AI agent (Claude Code or Codex) to protect a we
 
 > **Status (10/10/2026):** method and roadmap published; automatic v1 scripts under construction. The script already works with the agent doing the checks.
 
-## ðŸ“– User guide
+## 📖 User guide
 
-Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-blinda-site/
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-blinda-site/guia/en/**
 
 ## How to use it today
 
@@ -24,7 +24,7 @@ Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-bl
 
 ## The 7 steps
 
-Diagnose â†’ Report â†’ Plan â†’ Backup â†’ Simulate â†’ Apply â†’ Verify. The first three only read.
+Diagnose → Report → Plan → Backup → Simulate → Apply → Verify. The first three only read.
 
 ## Layers
 
@@ -38,10 +38,10 @@ Diagnose â†’ Report â†’ Plan â†’ Backup â†’ Simulate â†�
 
 ## Files
 
-- [`METODO.md`](METODO.md) (in Portuguese) â€” script the agent follows
-- [`ROADMAP.md`](ROADMAP.md) (in Portuguese) â€” principles, risk matrix, pilot and status
-- [`modelos/`](modelos/) â€” report and plan templates
+- [`METODO.md`](METODO.md) (in Portuguese) — script the agent follows
+- [`ROADMAP.md`](ROADMAP.md) (in Portuguese) — principles, risk matrix, pilot and status
+- [`modelos/`](modelos/) — report and plan templates
 
 ## License
 
-MIT. Free and open â€” [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/).
+MIT. Free and open — [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-blinda-site/arckhe-blinda-site).
